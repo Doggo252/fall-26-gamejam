@@ -2,7 +2,7 @@ using System;
 using UnityEditor;
 using UnityEngine;
 
-// Assert-based checks of the Dungeon rules. Run from the menu or: unity command script eval 'DungeonSelfTest.Run()'
+// Checks of the Dungeon rules. Run from the Dungeon menu.
 public static class DungeonSelfTest
 {
     public static readonly string[] Level1 =
