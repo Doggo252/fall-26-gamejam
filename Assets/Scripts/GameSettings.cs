@@ -8,7 +8,6 @@ public static class GameSettings
     public static float Music { get => PlayerPrefs.GetFloat("audio.music", 0.7f); set => PlayerPrefs.SetFloat("audio.music", value); }
     public static float Sfx { get => PlayerPrefs.GetFloat("audio.sfx", 0.8f); set => PlayerPrefs.SetFloat("audio.sfx", value); }
 
-    // shortcut: stored only; the game has no mouse-driven camera yet. Use it once pan or zoom exists.
     public static float MouseSensitivity { get => PlayerPrefs.GetFloat("input.sensitivity", 1f); set => PlayerPrefs.SetFloat("input.sensitivity", value); }
 
     public static int Quality

@@ -98,7 +98,7 @@ public class Dungeon
         return true;
     }
 
-    // Everything after the villain's action. `movedTo` is where a crate just landed (null for a wait).
+    // Everything after the villain's action. movedTo is where a crate just landed (null for a wait).
     // A crate landing on a potion uses it up: haste gives the villain another move right away, stone turns the crate to stone.
     // Then the companions act, then the hero.
     public int Resolve(Vector2Int? movedTo)

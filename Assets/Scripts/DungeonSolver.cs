@@ -11,15 +11,15 @@ public static class DungeonSolver
 {
     static readonly Vector2Int[] Dirs = Dungeon.Dirs;
     static readonly string[] DirNames = { "up", "right", "down", "left" };
-
-    // A villain turn: slide the crate at `from` one cell in direction `dir`, or wait when `dir` is -1.
+    // A villain turn: slide the crate on cell "from" one step in direction "dir", or wait when dir is -1.
+    // A villain turn: slide the crate at from one cell in direction dir, or wait when dir is -1.
     public struct Move
     {
         public Vector2Int from; public int dir;
         public override string ToString() => dir < 0 ? "wait" : $"crate {from} {DirNames[dir]}";
     }
 
-    // Returns the winning moves, or null. `complete` is true when every reachable position was checked,
+    // Returns the winning moves, or null. complete is true when every reachable position was checked,
     // so null then means the level cannot be won at all.
     // singleCrate: the villain may only ever move one crate (whichever it moves first), to prove a level needs more.
     public static List<Move> Solve(Dungeon start, out bool complete, int maxPositions = 200_000, bool singleCrate = false)
