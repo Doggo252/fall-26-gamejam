@@ -58,3 +58,7 @@ When ponytail (or any minimal-change approach) would leave out an extra such as 
 
 - **Never commit or push.** The user handles all git commits and pushes.
 - If a commit ever does happen, **never add a `Co-Authored-By` line** or any other AI attribution to the message.
+
+<!-- caveman-blocks:start -->
+@.blocks/INDEX.md
+<!-- caveman-blocks:end -->
