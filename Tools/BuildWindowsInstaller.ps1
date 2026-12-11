@@ -1,4 +1,4 @@
-# Builds "Builds\Dungeons n' Puzzles v1.0 Setup.exe" from Builds\Windows, with the game icon on the setup file.
+# Builds "Builds\Windows\Dungeons n' Puzzles v1.0 Setup.exe" from Builds\Windows, with the game icon on the setup file.
 # Needs Inno Setup 6 (winget install JRSoftware.InnoSetup). Run from the repo root: pwsh Tools\BuildWindowsInstaller.ps1
 $ErrorActionPreference = 'Stop'
 Add-Type -AssemblyName System.Drawing
@@ -34,4 +34,4 @@ $w.Flush()
 
 & "$env:LOCALAPPDATA\Programs\Inno Setup 6\ISCC.exe" /Q 'Tools\WindowsInstaller.iss'
 if ($LASTEXITCODE) { throw "ISCC failed ($LASTEXITCODE)" }
-Get-Item "Builds\Dungeons n' Puzzles v1.0 Setup.exe"
+Get-Item "Builds\Windows\Dungeons n' Puzzles v1.0 Setup.exe"
